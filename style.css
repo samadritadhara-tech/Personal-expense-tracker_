@@ -1,0 +1,47 @@
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+/* Indigo Navbar (indigo-600) */
+.navbar-indigo {
+    background-color: #6610f2;
+}
+
+/* Headings (indigo-800) */
+.heading-indigo {
+    color: #2c0b8e;
+    font-weight: 600;
+}
+
+#expense-form .form-control,
+#expense-form .form-select {
+    min-height: 42px;
+}
+
+/* Card styling */
+.card {
+    border-radius: 0.75rem;
+}
+
+/* Table header and rows (indigo-100) */
+.table-indigo thead {
+    background-color: #e0cffc;
+}
+
+.table-indigo thead th {
+    color: #2c0b8e;
+    border-bottom-color: #c7b0f7;
+}
+
+.table-indigo tbody tr {
+    background-color: #e0cffc;
+}
+
+.table-indigo tbody tr:hover {
+    background-color: #d0b8ff;
+}
+
+table {
+    margin-bottom: 0;
+}
